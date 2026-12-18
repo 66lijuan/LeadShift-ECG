@@ -1,0 +1,10 @@
+# Python 3.12, CUDA 12.6 wheel for NVIDIA GPU. CPU-only runs are possible in principle
+# but the reported timings and scripts assume CUDA.
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.6.0+cu126
+numpy==2.3.5
+pandas==3.0.1
+matplotlib==3.11.2
+seaborn==0.13.2
+python-docx==1.2.0
+Pillow==12.3.0

@@ -1,0 +1,117 @@
+{
+  "dataset": {
+    "records": 21799,
+    "patients": 18869,
+    "excluded_zero_superclass": 411,
+    "split_counts": {
+      "train": 17084,
+      "val": 2146,
+      "test": 2158
+    },
+    "classes": {
+      "NORM": 9514,
+      "MI": 5469,
+      "STTC": 5235,
+      "CD": 4898,
+      "HYP": 2649
+    }
+  },
+  "headline_test": {
+    "full": {
+      "ERM": {
+        "auroc_mean": 0.8990593808060519,
+        "auroc_std": 0.00519352049496485,
+        "auprc_mean": 0.7675502353513665,
+        "macro_f1_mean": 0.6621399469180218,
+        "brier_mean": 0.10074043586004582,
+        "ece_raw": 0.04239182989269836,
+        "ece_temperature": 0.03669752440356918,
+        "conformal_coverage": 0.8961075069508805,
+        "conformal_set_size": 1.0755020080321285
+      },
+      "LeadShift-ECG": {
+        "auroc_mean": 0.9207141032918974,
+        "auroc_std": 0.000455055202348376,
+        "auprc_mean": 0.8092718373655404,
+        "macro_f1_mean": 0.7195606618763941,
+        "brier_mean": 0.08665596702174033,
+        "ece_raw": 0.033626803457949876,
+        "ece_temperature": 0.020280988260028738,
+        "conformal_coverage": 0.8978992894655545,
+        "conformal_set_size": 1.0336113685511277
+      }
+    },
+    "random25": {
+      "ERM": {
+        "auroc_mean": 0.8151108517843723,
+        "auroc_std": 0.011877412426453595,
+        "auprc_mean": 0.6225010533310416,
+        "macro_f1_mean": 0.5332887490447765,
+        "brier_mean": 0.14765268196734357,
+        "ece_raw": 0.08414556525882415,
+        "ece_temperature": 0.07938223605253353,
+        "conformal_coverage": 0.9008341056533827,
+        "conformal_set_size": 1.2498115539079393
+      },
+      "LeadShift-ECG": {
+        "auroc_mean": 0.9111955543546496,
+        "auroc_std": 0.0006794859878717028,
+        "auprc_mean": 0.7892577240825246,
+        "macro_f1_mean": 0.6978376025072911,
+        "brier_mean": 0.09147897231221376,
+        "ece_raw": 0.033149725860281094,
+        "ece_temperature": 0.020614464936509227,
+        "conformal_coverage": 0.8955761507568735,
+        "conformal_set_size": 1.0436515291936979
+      }
+    },
+    "random50": {
+      "ERM": {
+        "auroc_mean": 0.7087575650071688,
+        "auroc_std": 0.011631591530760483,
+        "auprc_mean": 0.4819822402414096,
+        "macro_f1_mean": 0.36625236006823253,
+        "brier_mean": 0.19635982648635222,
+        "ece_raw": 0.13221626915976722,
+        "ece_temperature": 0.11910225142807385,
+        "conformal_coverage": 0.9009762125424777,
+        "conformal_set_size": 1.3900463392029658
+      },
+      "LeadShift-ECG": {
+        "auroc_mean": 0.8948121502787805,
+        "auroc_std": 0.00097653313492668,
+        "auprc_mean": 0.7584488791233025,
+        "macro_f1_mean": 0.6644458666279253,
+        "brier_mean": 0.09830979309388445,
+        "ece_raw": 0.029401980142569725,
+        "ece_temperature": 0.02005925216512673,
+        "conformal_coverage": 0.8964287920914428,
+        "conformal_set_size": 1.0698115539079396
+      }
+    },
+    "single_II": {
+      "ERM": {
+        "auroc_mean": 0.542459536616111,
+        "auroc_std": 0.007712779215755783,
+        "auprc_mean": 0.31255361286441546,
+        "macro_f1_mean": 0.11610477012487215,
+        "brier_mean": 0.22885490731271033,
+        "ece_raw": 0.17447459277227073,
+        "ece_temperature": 0.15103588224787715,
+        "conformal_coverage": 0.9022551745443312,
+        "conformal_set_size": 1.5392647513129443
+      },
+      "LeadShift-ECG": {
+        "auroc_mean": 0.8363634110509152,
+        "auroc_std": 0.0017848473653940481,
+        "auprc_mean": 0.6453498385517488,
+        "macro_f1_mean": 0.5367010412994473,
+        "brier_mean": 0.12050596587633529,
+        "ece_raw": 0.0293685979698087,
+        "ece_temperature": 0.0253748609357855,
+        "conformal_coverage": 0.897126969416126,
+        "conformal_set_size": 1.1540315106580168
+      }
+    }
+  }
+}

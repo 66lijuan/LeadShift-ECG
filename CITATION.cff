@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite this course project and the PTB-XL dataset."
+title: "LeadShift-ECG: Structured LeadDrop for Missing-Lead ECG Multi-Label Diagnosis and Reliability Validation"
+type: software
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+repository-code: "https://github.com/66lijuan/LeadShift-ECG"
+authors:
+  - family-names: Li
+    given-names: Juan
+    alias: "李娟"
+references:
+  - type: article
+    title: "PTB-XL, a large publicly available electrocardiography dataset"
+    authors:
+      - family-names: Wagner
+        given-names: Patrick
+      - family-names: Strodthoff
+        given-names: Nils
+      - family-names: Bousseljot
+        given-names: Ralf-Dieter
+      - family-names: Kreiseler
+        given-names: Dieter
+      - family-names: Lunze
+        given-names: Fabian I.
+      - family-names: Samek
+        given-names: Wojciech
+      - family-names: Schaeffter
+        given-names: Tobias
+    year: 2020
+    journal: "Scientific Data"
+    volume: 7
+    start: 130
+    doi: "10.1038/s41597-020-0495-6"

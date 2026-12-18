@@ -1,0 +1,12 @@
+.venv/
+.tmp/
+pip_tmp2/
+__pycache__/
+*.pyc
+*.part
+data/ptbxl/
+data/processed/
+wheelhouse/
+results/runs/**/model_last.pt
+results/runs/**/train.log
+*.log

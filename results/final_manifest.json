@@ -1,0 +1,48 @@
+{
+  "project": "LeadShift-ECG",
+  "frozen_before_test_evaluation": true,
+  "selection_criterion": "Mean validation macro AUROC over seven pre-specified lead-availability regimes, averaged across all 5 evaluation mask repetitions per regime. Selection used fold 9 only; fold 10 had not been evaluated when this manifest was written.",
+  "selected_method": {
+    "display_name": "LeadShift-ECG (structured LeadDrop)",
+    "train_method": "leaddrop",
+    "mask_mode": "structured",
+    "consistency_weight": 0.0
+  },
+  "main_comparison": {
+    "ERM": ["erm_s42", "erm_s2024", "erm_s2025"],
+    "LeadShift-ECG": ["ld_struct_s42", "ld_struct_s2024", "ld_struct_s2025"]
+  },
+  "ablation_only": {
+    "LeadDrop-IID": ["ld_iid_s42", "ld_iid_s2024", "ld_iid_s2025"],
+    "LeadDrop-MVC (consistency weight 0.2)": ["leadshift_s42", "leadshift_s2024", "leadshift_s2025"]
+  },
+  "seeds": [42, 2024, 2025],
+  "regimes": {
+    "full": "All 12 leads observed",
+    "random25": "Each lead independently missing with p=0.25; 5 fixed mask repetitions",
+    "random50": "Each lead independently missing with p=0.50; 5 fixed mask repetitions",
+    "no_limb": "All six limb leads missing; only V1-V6 observed",
+    "no_chest": "All six chest leads missing; only I,II,III,aVR,aVL,aVF observed",
+    "reduced3": "Only I, II and V2 observed",
+    "single_II": "Only lead II observed"
+  },
+  "training": {
+    "epochs": 22,
+    "batch_size": 128,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine annealing to 1e-5",
+    "dropout": 0.25
+  },
+  "selection_evidence_before_test": {
+    "ERM_mean_val_auroc": 0.75446,
+    "LeadDrop-IID_mean_val_auroc": 0.88960,
+    "LeadShift-ECG_mean_val_auroc": 0.89870,
+    "LeadDrop-MVC_mean_val_auroc": 0.88949,
+    "chosen": "LeadShift-ECG (structured LeadDrop)",
+    "note": "The full 7-regime validation mean is reported for transparency. Checkpoint selection in train.py used a fixed 4-view validation composite; this selection table uses all 7 validation regimes only after training and before any test access. MVC consistency regularization underperformed structured LeadDrop and was not adopted."
+  },
+  "evaluation_mask_seed": 20260101,
+  "test_outcomes_seen_before_manifest": false
+}

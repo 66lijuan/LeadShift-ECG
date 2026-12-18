@@ -1,0 +1,26 @@
+{
+  "method": "leaddrop",
+  "mask_mode": "iid",
+  "consistency_weight": 0.2,
+  "seed": 2024,
+  "epochs": 22,
+  "batch_size": 128,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "dropout": 0.25,
+  "tag": "ld_iid_s2024",
+  "device": "cuda",
+  "max_steps": 0,
+  "n_train": 17084,
+  "n_val": 2146,
+  "parameters": 447045,
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "device_name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "torch": "2.6.0+cu126"
+}
